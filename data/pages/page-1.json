@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "date": "2026-12-01",
+      "copyright": "帝企鹅，毛德皇后地，南极洲 (© Stefan Christmann/Nature Picture Library)",
+      "jpg": "https://cn.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_UHD.jpg",
+      "webp": "https://cn.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_UHD.jpg",
+      "thumb": "https://cn.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_400x240.jpg"
+    },
+    {
       "date": "2026-11-30",
       "copyright": "奎雷英，特罗特尼什半岛，斯凯岛，苏格兰 (© Matt Anderson Photography/Getty Images)",
       "jpg": "https://cn.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_UHD.jpg",
@@ -286,18 +293,11 @@
       "jpg": "https://cn.bing.com/th?id=OHR.VietnamBridge_ZH-CN6134321119_UHD.jpg",
       "webp": "https://cn.bing.com/th?id=OHR.VietnamBridge_ZH-CN6134321119_UHD.jpg",
       "thumb": "https://cn.bing.com/th?id=OHR.VietnamBridge_ZH-CN6134321119_400x240.jpg"
-    },
-    {
-      "date": "2026-10-20",
-      "copyright": "褐喉三趾树懒，塔拉曼卡旧港，哥斯达黎加 (© Suzi Eszterhas/Minden Pictures)",
-      "jpg": "https://cn.bing.com/th?id=OHR.BrownSloth_ZH-CN5776383136_UHD.jpg",
-      "webp": "https://cn.bing.com/th?id=OHR.BrownSloth_ZH-CN5776383136_UHD.jpg",
-      "thumb": "https://cn.bing.com/th?id=OHR.BrownSloth_ZH-CN5776383136_400x240.jpg"
     }
   ],
   "page": 1,
   "pageSize": 42,
-  "total": 2127,
+  "total": 2128,
   "totalPages": 51,
   "hasMore": true
 }
