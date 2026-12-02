@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "date": "2026-12-03",
+      "copyright": "拱门遗迹上的孟加拉榕，伦滕波尔国家公园，印度 (© Vincent Grafhorst/Minden Pictures)",
+      "jpg": "https://cn.bing.com/th?id=OHR.FicasBenghalensis_ZH-CN3012138144_UHD.jpg",
+      "webp": "https://cn.bing.com/th?id=OHR.FicasBenghalensis_ZH-CN3012138144_UHD.jpg",
+      "thumb": "https://cn.bing.com/th?id=OHR.FicasBenghalensis_ZH-CN3012138144_400x240.jpg"
+    },
+    {
       "date": "2026-12-02",
       "copyright": "瓦莱塔历史名城，马耳他 (© RudyBalasko/Getty Images)",
       "jpg": "https://cn.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_UHD.jpg",
@@ -286,18 +293,11 @@
       "jpg": "https://cn.bing.com/th?id=OHR.YellowstoneWolves_ZH-CN6767268961_UHD.jpg",
       "webp": "https://cn.bing.com/th?id=OHR.YellowstoneWolves_ZH-CN6767268961_UHD.jpg",
       "thumb": "https://cn.bing.com/th?id=OHR.YellowstoneWolves_ZH-CN6767268961_400x240.jpg"
-    },
-    {
-      "date": "2026-10-22",
-      "copyright": "内藏山国立公园的秋景，韩国 (© Twenty47studio/Getty Images)",
-      "jpg": "https://cn.bing.com/th?id=OHR.NaejangsanNP_ZH-CN6538893004_UHD.jpg",
-      "webp": "https://cn.bing.com/th?id=OHR.NaejangsanNP_ZH-CN6538893004_UHD.jpg",
-      "thumb": "https://cn.bing.com/th?id=OHR.NaejangsanNP_ZH-CN6538893004_400x240.jpg"
     }
   ],
   "page": 1,
   "pageSize": 42,
-  "total": 2129,
+  "total": 2130,
   "totalPages": 51,
   "hasMore": true
 }
