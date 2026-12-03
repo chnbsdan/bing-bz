@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "date": "2026-12-04",
+      "copyright": "雌猎豹与幼崽，桑布鲁地区，肯尼亚 (© Andy Rouse/Nature Picture Library)",
+      "jpg": "https://cn.bing.com/th?id=OHR.CheetahLove_ZH-CN3674247757_UHD.jpg",
+      "webp": "https://cn.bing.com/th?id=OHR.CheetahLove_ZH-CN3674247757_UHD.jpg",
+      "thumb": "https://cn.bing.com/th?id=OHR.CheetahLove_ZH-CN3674247757_400x240.jpg"
+    },
+    {
       "date": "2026-12-03",
       "copyright": "拱门遗迹上的孟加拉榕，伦滕波尔国家公园，印度 (© Vincent Grafhorst/Minden Pictures)",
       "jpg": "https://cn.bing.com/th?id=OHR.FicasBenghalensis_ZH-CN3012138144_UHD.jpg",
@@ -286,18 +293,11 @@
       "jpg": "https://cn.bing.com/th?id=OHR.PortugueseLibrary_ZH-CN7096893027_UHD.jpg",
       "webp": "https://cn.bing.com/th?id=OHR.PortugueseLibrary_ZH-CN7096893027_UHD.jpg",
       "thumb": "https://cn.bing.com/th?id=OHR.PortugueseLibrary_ZH-CN7096893027_400x240.jpg"
-    },
-    {
-      "date": "2026-10-23",
-      "copyright": "两只灰狼，黄石国家公园，怀俄明州，美国 (© John Morrison/Getty Images)",
-      "jpg": "https://cn.bing.com/th?id=OHR.YellowstoneWolves_ZH-CN6767268961_UHD.jpg",
-      "webp": "https://cn.bing.com/th?id=OHR.YellowstoneWolves_ZH-CN6767268961_UHD.jpg",
-      "thumb": "https://cn.bing.com/th?id=OHR.YellowstoneWolves_ZH-CN6767268961_400x240.jpg"
     }
   ],
   "page": 1,
   "pageSize": 42,
-  "total": 2130,
+  "total": 2131,
   "totalPages": 51,
   "hasMore": true
 }
