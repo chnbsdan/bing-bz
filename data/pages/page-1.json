@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "date": "2026-12-05",
+      "copyright": "鲍曼海滩红树林运河，萨尼贝尔岛，佛罗里达州，美国 (© Diana Robinson Photography/Getty Images)",
+      "jpg": "https://cn.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_UHD.jpg",
+      "webp": "https://cn.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_UHD.jpg",
+      "thumb": "https://cn.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_400x240.jpg"
+    },
+    {
       "date": "2026-12-04",
       "copyright": "雌猎豹与幼崽，桑布鲁地区，肯尼亚 (© Andy Rouse/Nature Picture Library)",
       "jpg": "https://cn.bing.com/th?id=OHR.CheetahLove_ZH-CN3674247757_UHD.jpg",
@@ -286,18 +293,11 @@
       "jpg": "https://cn.bing.com/th?id=OHR.MaligneFest_ZH-CN8343066766_UHD.jpg",
       "webp": "https://cn.bing.com/th?id=OHR.MaligneFest_ZH-CN8343066766_UHD.jpg",
       "thumb": "https://cn.bing.com/th?id=OHR.MaligneFest_ZH-CN8343066766_400x240.jpg"
-    },
-    {
-      "date": "2026-10-24",
-      "copyright": "皇家葡萄牙语阅览室，里约热内卢，巴西 (© Antonio Salaverry/Shutterstock)",
-      "jpg": "https://cn.bing.com/th?id=OHR.PortugueseLibrary_ZH-CN7096893027_UHD.jpg",
-      "webp": "https://cn.bing.com/th?id=OHR.PortugueseLibrary_ZH-CN7096893027_UHD.jpg",
-      "thumb": "https://cn.bing.com/th?id=OHR.PortugueseLibrary_ZH-CN7096893027_400x240.jpg"
     }
   ],
   "page": 1,
   "pageSize": 42,
-  "total": 2131,
+  "total": 2132,
   "totalPages": 51,
   "hasMore": true
 }
