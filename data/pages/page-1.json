@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "date": "2026-12-06",
+      "copyright": "俯瞰多瑙河的渔人堡，布达佩斯，匈牙利 (© ZoltanGabor/Getty Images)",
+      "jpg": "https://cn.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_UHD.jpg",
+      "webp": "https://cn.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_UHD.jpg",
+      "thumb": "https://cn.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_400x240.jpg"
+    },
+    {
       "date": "2026-12-05",
       "copyright": "鲍曼海滩红树林运河，萨尼贝尔岛，佛罗里达州，美国 (© Diana Robinson Photography/Getty Images)",
       "jpg": "https://cn.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_UHD.jpg",
@@ -286,18 +293,11 @@
       "jpg": "https://cn.bing.com/th?id=OHR.SitovoWaterfall_ZH-CN8495214046_UHD.jpg",
       "webp": "https://cn.bing.com/th?id=OHR.SitovoWaterfall_ZH-CN8495214046_UHD.jpg",
       "thumb": "https://cn.bing.com/th?id=OHR.SitovoWaterfall_ZH-CN8495214046_400x240.jpg"
-    },
-    {
-      "date": "2026-10-25",
-      "copyright": "玛琳湖，贾斯珀国家公园，艾伯塔省，加拿大 (© Andrey Popov/Getty Images)",
-      "jpg": "https://cn.bing.com/th?id=OHR.MaligneFest_ZH-CN8343066766_UHD.jpg",
-      "webp": "https://cn.bing.com/th?id=OHR.MaligneFest_ZH-CN8343066766_UHD.jpg",
-      "thumb": "https://cn.bing.com/th?id=OHR.MaligneFest_ZH-CN8343066766_400x240.jpg"
     }
   ],
   "page": 1,
   "pageSize": 42,
-  "total": 2132,
+  "total": 2133,
   "totalPages": 51,
   "hasMore": true
 }
