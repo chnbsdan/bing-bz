@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "date": "2026-12-07",
+      "copyright": "喀纳斯冬日雪景，新疆，中国 (© HuanPhoto/Shutterstock)",
+      "jpg": "https://cn.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_UHD.jpg",
+      "webp": "https://cn.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_UHD.jpg",
+      "thumb": "https://cn.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_400x240.jpg"
+    },
+    {
       "date": "2026-12-06",
       "copyright": "俯瞰多瑙河的渔人堡，布达佩斯，匈牙利 (© ZoltanGabor/Getty Images)",
       "jpg": "https://cn.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_UHD.jpg",
@@ -286,18 +293,11 @@
       "jpg": "https://cn.bing.com/th?id=OHR.PondCypress_ZH-CN9472607734_UHD.jpg",
       "webp": "https://cn.bing.com/th?id=OHR.PondCypress_ZH-CN9472607734_UHD.jpg",
       "thumb": "https://cn.bing.com/th?id=OHR.PondCypress_ZH-CN9472607734_400x240.jpg"
-    },
-    {
-      "date": "2026-10-26",
-      "copyright": "秋日瀑布，西托沃附近，普罗夫迪夫州，保加利亚 (© Nadya85/Getty Images)",
-      "jpg": "https://cn.bing.com/th?id=OHR.SitovoWaterfall_ZH-CN8495214046_UHD.jpg",
-      "webp": "https://cn.bing.com/th?id=OHR.SitovoWaterfall_ZH-CN8495214046_UHD.jpg",
-      "thumb": "https://cn.bing.com/th?id=OHR.SitovoWaterfall_ZH-CN8495214046_400x240.jpg"
     }
   ],
   "page": 1,
   "pageSize": 42,
-  "total": 2133,
+  "total": 2134,
   "totalPages": 51,
   "hasMore": true
 }
