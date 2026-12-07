@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "date": "2026-12-08",
+      "copyright": "北极光下白雪覆盖的森林，莱维，拉普兰，芬兰 (© Roberto Moiola/Getty Images)",
+      "jpg": "https://cn.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_UHD.jpg",
+      "webp": "https://cn.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_UHD.jpg",
+      "thumb": "https://cn.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_400x240.jpg"
+    },
+    {
       "date": "2026-12-07",
       "copyright": "喀纳斯冬日雪景，新疆，中国 (© HuanPhoto/Shutterstock)",
       "jpg": "https://cn.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_UHD.jpg",
@@ -286,18 +293,11 @@
       "jpg": "https://cn.bing.com/th?id=OHR.KuneticeCastle_ZH-CN8895858920_UHD.jpg",
       "webp": "https://cn.bing.com/th?id=OHR.KuneticeCastle_ZH-CN8895858920_UHD.jpg",
       "thumb": "https://cn.bing.com/th?id=OHR.KuneticeCastle_ZH-CN8895858920_400x240.jpg"
-    },
-    {
-      "date": "2026-10-27",
-      "copyright": "秋叶缤纷的池杉林，乔治亚州，美国 (© Chris Moore/Getty Images)",
-      "jpg": "https://cn.bing.com/th?id=OHR.PondCypress_ZH-CN9472607734_UHD.jpg",
-      "webp": "https://cn.bing.com/th?id=OHR.PondCypress_ZH-CN9472607734_UHD.jpg",
-      "thumb": "https://cn.bing.com/th?id=OHR.PondCypress_ZH-CN9472607734_400x240.jpg"
     }
   ],
   "page": 1,
   "pageSize": 42,
-  "total": 2134,
+  "total": 2135,
   "totalPages": 51,
   "hasMore": true
 }
