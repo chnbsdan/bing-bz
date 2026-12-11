@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "date": "2026-12-12",
+      "copyright": "一品红植株 (© egiadone/Getty Images)",
+      "jpg": "https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_UHD.jpg",
+      "webp": "https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_UHD.jpg",
+      "thumb": "https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_400x240.jpg"
+    },
+    {
       "date": "2026-12-11",
       "copyright": "喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度 (© anand purohit/Getty Images)",
       "jpg": "https://cn.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_UHD.jpg",
@@ -286,18 +293,11 @@
       "jpg": "https://cn.bing.com/th?id=OHR.SchwarzwaldAutumn_ZH-CN6323627599_UHD.jpg",
       "webp": "https://cn.bing.com/th?id=OHR.SchwarzwaldAutumn_ZH-CN6323627599_UHD.jpg",
       "thumb": "https://cn.bing.com/th?id=OHR.SchwarzwaldAutumn_ZH-CN6323627599_400x240.jpg"
-    },
-    {
-      "date": "2026-10-31",
-      "copyright": "圣巴尔多禄茂教堂，法兰克福，德国 (© AlxeyPnferov/Getty Images)",
-      "jpg": "https://cn.bing.com/th?id=OHR.FrankfurtHalloween_ZH-CN5998782698_UHD.jpg",
-      "webp": "https://cn.bing.com/th?id=OHR.FrankfurtHalloween_ZH-CN5998782698_UHD.jpg",
-      "thumb": "https://cn.bing.com/th?id=OHR.FrankfurtHalloween_ZH-CN5998782698_400x240.jpg"
     }
   ],
   "page": 1,
   "pageSize": 42,
-  "total": 2138,
+  "total": 2139,
   "totalPages": 51,
   "hasMore": true
 }
