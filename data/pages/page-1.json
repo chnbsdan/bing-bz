@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "date": "2026-12-11",
+      "copyright": "喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度 (© anand purohit/Getty Images)",
+      "jpg": "https://cn.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_UHD.jpg",
+      "webp": "https://cn.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_UHD.jpg",
+      "thumb": "https://cn.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_400x240.jpg"
+    },
+    {
       "date": "2026-12-10",
       "copyright": "黎明时分的黇鹿，柴郡，英格兰 (© Ben Hall/Nature Picture Library)",
       "jpg": "https://cn.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_UHD.jpg",
@@ -286,18 +293,11 @@
       "jpg": "https://cn.bing.com/th?id=OHR.FrankfurtHalloween_ZH-CN5998782698_UHD.jpg",
       "webp": "https://cn.bing.com/th?id=OHR.FrankfurtHalloween_ZH-CN5998782698_UHD.jpg",
       "thumb": "https://cn.bing.com/th?id=OHR.FrankfurtHalloween_ZH-CN5998782698_400x240.jpg"
-    },
-    {
-      "date": "2026-10-30",
-      "copyright": "沙丘鹤，博斯克德尔阿帕奇国家野生动物保护区，新墨西哥州，美国 (© Terry St.Louis/Getty Images)",
-      "jpg": "https://cn.bing.com/th?id=OHR.AutumnCranes_ZH-CN5772055404_UHD.jpg",
-      "webp": "https://cn.bing.com/th?id=OHR.AutumnCranes_ZH-CN5772055404_UHD.jpg",
-      "thumb": "https://cn.bing.com/th?id=OHR.AutumnCranes_ZH-CN5772055404_400x240.jpg"
     }
   ],
   "page": 1,
   "pageSize": 42,
-  "total": 2137,
+  "total": 2138,
   "totalPages": 51,
   "hasMore": true
 }
