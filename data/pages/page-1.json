@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "date": "2026-12-16",
+      "copyright": "日出时的云杉林与群山，波克卢卡，斯洛文尼亚 (© 24K-Production/Alamy)",
+      "jpg": "https://cn.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_UHD.jpg",
+      "webp": "https://cn.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_UHD.jpg",
+      "thumb": "https://cn.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_400x240.jpg"
+    },
+    {
       "date": "2026-12-15",
       "copyright": "圣诞集市，拉芬纳峡谷，黑森林，德国 (© Arnulf Hettrich/Getty Images)",
       "jpg": "https://cn.bing.com/th?id=OHR.BlackForest_ZH-CN0985743298_UHD.jpg",
@@ -286,18 +293,11 @@
       "jpg": "https://cn.bing.com/th?id=OHR.StileCrossing_ZH-CN9811465935_UHD.jpg",
       "webp": "https://cn.bing.com/th?id=OHR.StileCrossing_ZH-CN9811465935_UHD.jpg",
       "thumb": "https://cn.bing.com/th?id=OHR.StileCrossing_ZH-CN9811465935_400x240.jpg"
-    },
-    {
-      "date": "2026-11-04",
-      "copyright": "五彩落羽杉间划船的人们，宣城，安徽省，中国 (© Jackal Pan/Getty Images)",
-      "jpg": "https://cn.bing.com/th?id=OHR.AutumnChina_ZH-CN7665959692_UHD.jpg",
-      "webp": "https://cn.bing.com/th?id=OHR.AutumnChina_ZH-CN7665959692_UHD.jpg",
-      "thumb": "https://cn.bing.com/th?id=OHR.AutumnChina_ZH-CN7665959692_400x240.jpg"
     }
   ],
   "page": 1,
   "pageSize": 42,
-  "total": 2142,
-  "totalPages": 51,
+  "total": 2143,
+  "totalPages": 52,
   "hasMore": true
 }
