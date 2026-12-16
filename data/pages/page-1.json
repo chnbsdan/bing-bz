@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "date": "2026-12-17",
+      "copyright": "第一只见川桥梁，福岛县，日本 (© iStock/Getty Images Plus)",
+      "jpg": "https://cn.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_UHD.jpg",
+      "webp": "https://cn.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_UHD.jpg",
+      "thumb": "https://cn.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_400x240.jpg"
+    },
+    {
       "date": "2026-12-16",
       "copyright": "日出时的云杉林与群山，波克卢卡，斯洛文尼亚 (© 24K-Production/Alamy)",
       "jpg": "https://cn.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_UHD.jpg",
@@ -286,18 +293,11 @@
       "jpg": "https://cn.bing.com/th?id=OHR.PipiwaiTrail_ZH-CN1811194311_UHD.jpg",
       "webp": "https://cn.bing.com/th?id=OHR.PipiwaiTrail_ZH-CN1811194311_UHD.jpg",
       "thumb": "https://cn.bing.com/th?id=OHR.PipiwaiTrail_ZH-CN1811194311_400x240.jpg"
-    },
-    {
-      "date": "2026-11-05",
-      "copyright": "石墙边的木制翻越梯，黑岩，湖区，英格兰 (© Alex Treadway/Getty Images)",
-      "jpg": "https://cn.bing.com/th?id=OHR.StileCrossing_ZH-CN9811465935_UHD.jpg",
-      "webp": "https://cn.bing.com/th?id=OHR.StileCrossing_ZH-CN9811465935_UHD.jpg",
-      "thumb": "https://cn.bing.com/th?id=OHR.StileCrossing_ZH-CN9811465935_400x240.jpg"
     }
   ],
   "page": 1,
   "pageSize": 42,
-  "total": 2143,
+  "total": 2144,
   "totalPages": 52,
   "hasMore": true
 }
