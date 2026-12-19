@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "date": "2026-12-19",
+      "copyright": "两只正在爬树的大熊猫，四川省，中国 (© Juan Carlos Munoz/Minden)",
+      "jpg": "https://cn.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_UHD.jpg",
+      "webp": "https://cn.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_UHD.jpg",
+      "thumb": "https://cn.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_400x240.jpg"
+    },
+    {
       "date": "2026-12-18",
       "copyright": "韦内雷港，拉斯佩齐亚，意大利 (© Sean Pavone/Getty Images)",
       "jpg": "https://cn.bing.com/th?id=OHR.PortoVenere_ZH-CN2256584154_UHD.jpg",
@@ -286,18 +293,11 @@
       "jpg": "https://cn.bing.com/th?id=OHR.DiwaliLamps_ZH-CN2462894749_UHD.jpg",
       "webp": "https://cn.bing.com/th?id=OHR.DiwaliLamps_ZH-CN2462894749_UHD.jpg",
       "thumb": "https://cn.bing.com/th?id=OHR.DiwaliLamps_ZH-CN2462894749_400x240.jpg"
-    },
-    {
-      "date": "2026-11-07",
-      "copyright": "草原上的一头野牛，西奥多·罗斯福国家公园，北达科他州，美国 (© Tandem Stock/Adobe Stock)",
-      "jpg": "https://cn.bing.com/th?id=OHR.DakotaBison_ZH-CN2302503868_UHD.jpg",
-      "webp": "https://cn.bing.com/th?id=OHR.DakotaBison_ZH-CN2302503868_UHD.jpg",
-      "thumb": "https://cn.bing.com/th?id=OHR.DakotaBison_ZH-CN2302503868_400x240.jpg"
     }
   ],
   "page": 1,
   "pageSize": 42,
-  "total": 2145,
+  "total": 2146,
   "totalPages": 52,
   "hasMore": true
 }
