@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "date": "2026-12-25",
+      "copyright": "冬日里的驯鹿，拉普兰大区，芬兰 (© Oliver Borchert/Shutterstock)",
+      "jpg": "https://cn.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_UHD.jpg",
+      "webp": "https://cn.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_UHD.jpg",
+      "thumb": "https://cn.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_400x240.jpg"
+    },
+    {
       "date": "2026-12-24",
       "copyright": "圣诞集市上的雪花球，萨尔茨堡，奥地利 (© George Pachantouris/Getty Images)",
       "jpg": "https://cn.bing.com/th?id=OHR.SantaStockings_ZH-CN9883648008_UHD.jpg",
@@ -286,18 +293,11 @@
       "jpg": "https://cn.bing.com/th?id=OHR.BlueHK_ZH-CN1382345392_UHD.jpg",
       "webp": "https://cn.bing.com/th?id=OHR.BlueHK_ZH-CN1382345392_UHD.jpg",
       "thumb": "https://cn.bing.com/th?id=OHR.BlueHK_ZH-CN1382345392_400x240.jpg"
-    },
-    {
-      "date": "2026-11-13",
-      "copyright": "亚伯拉罕湖，艾伯塔省，加拿大 (© Guang Cao/Getty Images)",
-      "jpg": "https://cn.bing.com/th?id=OHR.AbrahamCanada_ZH-CN0344365912_UHD.jpg",
-      "webp": "https://cn.bing.com/th?id=OHR.AbrahamCanada_ZH-CN0344365912_UHD.jpg",
-      "thumb": "https://cn.bing.com/th?id=OHR.AbrahamCanada_ZH-CN0344365912_400x240.jpg"
     }
   ],
   "page": 1,
   "pageSize": 42,
-  "total": 2151,
+  "total": 2152,
   "totalPages": 52,
   "hasMore": true
 }
