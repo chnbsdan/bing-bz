@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "date": "2026-12-26",
+      "copyright": "峰区国家公园，德比郡，英格兰 (© Pete Rowbottom/Getty Images)",
+      "jpg": "https://cn.bing.com/th?id=OHR.DerbyshireSnow_ZH-CN5725497492_UHD.jpg",
+      "webp": "https://cn.bing.com/th?id=OHR.DerbyshireSnow_ZH-CN5725497492_UHD.jpg",
+      "thumb": "https://cn.bing.com/th?id=OHR.DerbyshireSnow_ZH-CN5725497492_400x240.jpg"
+    },
+    {
       "date": "2026-12-25",
       "copyright": "冬日里的驯鹿，拉普兰大区，芬兰 (© Oliver Borchert/Shutterstock)",
       "jpg": "https://cn.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_UHD.jpg",
@@ -286,18 +293,11 @@
       "jpg": "https://cn.bing.com/th?id=OHR.FirstFrost_ZH-CN2219029557_UHD.jpg",
       "webp": "https://cn.bing.com/th?id=OHR.FirstFrost_ZH-CN2219029557_UHD.jpg",
       "thumb": "https://cn.bing.com/th?id=OHR.FirstFrost_ZH-CN2219029557_400x240.jpg"
-    },
-    {
-      "date": "2026-11-14",
-      "copyright": "中国香港维多利亚港 (© Juan Romero/Cavan Images)",
-      "jpg": "https://cn.bing.com/th?id=OHR.BlueHK_ZH-CN1382345392_UHD.jpg",
-      "webp": "https://cn.bing.com/th?id=OHR.BlueHK_ZH-CN1382345392_UHD.jpg",
-      "thumb": "https://cn.bing.com/th?id=OHR.BlueHK_ZH-CN1382345392_400x240.jpg"
     }
   ],
   "page": 1,
   "pageSize": 42,
-  "total": 2152,
+  "total": 2153,
   "totalPages": 52,
   "hasMore": true
 }
