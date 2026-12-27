@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "date": "2026-12-27",
+      "copyright": "北极光，伊卢利萨特上空，格陵兰岛 (© nevereverro/Getty Images)",
+      "jpg": "https://cn.bing.com/th?id=OHR.GreenlandAurora_ZH-CN4310467098_UHD.jpg",
+      "webp": "https://cn.bing.com/th?id=OHR.GreenlandAurora_ZH-CN4310467098_UHD.jpg",
+      "thumb": "https://cn.bing.com/th?id=OHR.GreenlandAurora_ZH-CN4310467098_400x240.jpg"
+    },
+    {
       "date": "2026-12-26",
       "copyright": "峰区国家公园，德比郡，英格兰 (© Pete Rowbottom/Getty Images)",
       "jpg": "https://cn.bing.com/th?id=OHR.DerbyshireSnow_ZH-CN5725497492_UHD.jpg",
@@ -286,18 +293,11 @@
       "jpg": "https://cn.bing.com/th?id=OHR.GilaCliff_ZH-CN2393001519_UHD.jpg",
       "webp": "https://cn.bing.com/th?id=OHR.GilaCliff_ZH-CN2393001519_UHD.jpg",
       "thumb": "https://cn.bing.com/th?id=OHR.GilaCliff_ZH-CN2393001519_400x240.jpg"
-    },
-    {
-      "date": "2026-11-15",
-      "copyright": "覆霜的红叶杜鹃 (© avoferten/Shutterstock)",
-      "jpg": "https://cn.bing.com/th?id=OHR.FirstFrost_ZH-CN2219029557_UHD.jpg",
-      "webp": "https://cn.bing.com/th?id=OHR.FirstFrost_ZH-CN2219029557_UHD.jpg",
-      "thumb": "https://cn.bing.com/th?id=OHR.FirstFrost_ZH-CN2219029557_400x240.jpg"
     }
   ],
   "page": 1,
   "pageSize": 42,
-  "total": 2153,
+  "total": 2154,
   "totalPages": 52,
   "hasMore": true
 }
