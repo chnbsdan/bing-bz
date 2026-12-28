@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "date": "2026-12-28",
+      "copyright": "萨斯巴胡神庙，瓜廖尔堡，中央邦，印度 (© ImagesofIndia/Shutterstock)",
+      "jpg": "https://cn.bing.com/th?id=OHR.GwaliorTemple_ZH-CN4486212672_UHD.jpg",
+      "webp": "https://cn.bing.com/th?id=OHR.GwaliorTemple_ZH-CN4486212672_UHD.jpg",
+      "thumb": "https://cn.bing.com/th?id=OHR.GwaliorTemple_ZH-CN4486212672_400x240.jpg"
+    },
+    {
       "date": "2026-12-27",
       "copyright": "北极光，伊卢利萨特上空，格陵兰岛 (© nevereverro/Getty Images)",
       "jpg": "https://cn.bing.com/th?id=OHR.GreenlandAurora_ZH-CN4310467098_UHD.jpg",
@@ -286,18 +293,11 @@
       "jpg": "https://cn.bing.com/th?id=OHR.TrailCedars_ZH-CN2670680285_UHD.jpg",
       "webp": "https://cn.bing.com/th?id=OHR.TrailCedars_ZH-CN2670680285_UHD.jpg",
       "thumb": "https://cn.bing.com/th?id=OHR.TrailCedars_ZH-CN2670680285_400x240.jpg"
-    },
-    {
-      "date": "2026-11-16",
-      "copyright": "美国新墨西哥州吉拉悬崖民居国家纪念地 (© Chiara Salvadori/Getty Images)",
-      "jpg": "https://cn.bing.com/th?id=OHR.GilaCliff_ZH-CN2393001519_UHD.jpg",
-      "webp": "https://cn.bing.com/th?id=OHR.GilaCliff_ZH-CN2393001519_UHD.jpg",
-      "thumb": "https://cn.bing.com/th?id=OHR.GilaCliff_ZH-CN2393001519_400x240.jpg"
     }
   ],
   "page": 1,
   "pageSize": 42,
-  "total": 2154,
+  "total": 2155,
   "totalPages": 52,
   "hasMore": true
 }
