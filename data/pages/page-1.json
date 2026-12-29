@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "date": "2026-12-30",
+      "copyright": "卡拉肖堡，阿布鲁佐大区，意大利 (© Robert Harding/Adobe Stock)",
+      "jpg": "https://cn.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_UHD.jpg",
+      "webp": "https://cn.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_UHD.jpg",
+      "thumb": "https://cn.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_400x240.jpg"
+    },
+    {
       "date": "2026-12-29",
       "copyright": "巧克力山，薄荷岛，菲律宾 (© Maciej Rutkowski/Getty Images)",
       "jpg": "https://cn.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_UHD.jpg",
@@ -286,18 +293,11 @@
       "jpg": "https://cn.bing.com/th?id=OHR.KnowledgeSculpture_ZH-CN3168800853_UHD.jpg",
       "webp": "https://cn.bing.com/th?id=OHR.KnowledgeSculpture_ZH-CN3168800853_UHD.jpg",
       "thumb": "https://cn.bing.com/th?id=OHR.KnowledgeSculpture_ZH-CN3168800853_400x240.jpg"
-    },
-    {
-      "date": "2026-11-18",
-      "copyright": "一对仓鸮 (© Zahoor Salmi/Getty Images)",
-      "jpg": "https://cn.bing.com/th?id=OHR.BarnOwlsUnite_ZH-CN2930153291_UHD.jpg",
-      "webp": "https://cn.bing.com/th?id=OHR.BarnOwlsUnite_ZH-CN2930153291_UHD.jpg",
-      "thumb": "https://cn.bing.com/th?id=OHR.BarnOwlsUnite_ZH-CN2930153291_400x240.jpg"
     }
   ],
   "page": 1,
   "pageSize": 42,
-  "total": 2156,
+  "total": 2157,
   "totalPages": 52,
   "hasMore": true
 }
