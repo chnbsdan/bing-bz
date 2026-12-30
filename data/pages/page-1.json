@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "date": "2026-12-31",
+      "copyright": "跨年夜午夜的大本钟，伦敦，英格兰 (© oversnap/Getty Images)",
+      "jpg": "https://cn.bing.com/th?id=OHR.LondonNYE_ZH-CN5407461757_UHD.jpg",
+      "webp": "https://cn.bing.com/th?id=OHR.LondonNYE_ZH-CN5407461757_UHD.jpg",
+      "thumb": "https://cn.bing.com/th?id=OHR.LondonNYE_ZH-CN5407461757_400x240.jpg"
+    },
+    {
       "date": "2026-12-30",
       "copyright": "卡拉肖堡，阿布鲁佐大区，意大利 (© Robert Harding/Adobe Stock)",
       "jpg": "https://cn.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_UHD.jpg",
@@ -286,18 +293,11 @@
       "jpg": "https://cn.bing.com/th?id=OHR.Megaptera_ZH-CN3361807823_UHD.jpg",
       "webp": "https://cn.bing.com/th?id=OHR.Megaptera_ZH-CN3361807823_UHD.jpg",
       "thumb": "https://cn.bing.com/th?id=OHR.Megaptera_ZH-CN3361807823_400x240.jpg"
-    },
-    {
-      "date": "2026-11-19",
-      "copyright": "雕塑《知识之躯》，由豪梅·普兰萨创作，位于德国法兰克福的法兰克福歌德大学 (© Todamo/Shutterstock)",
-      "jpg": "https://cn.bing.com/th?id=OHR.KnowledgeSculpture_ZH-CN3168800853_UHD.jpg",
-      "webp": "https://cn.bing.com/th?id=OHR.KnowledgeSculpture_ZH-CN3168800853_UHD.jpg",
-      "thumb": "https://cn.bing.com/th?id=OHR.KnowledgeSculpture_ZH-CN3168800853_400x240.jpg"
     }
   ],
   "page": 1,
   "pageSize": 42,
-  "total": 2157,
+  "total": 2158,
   "totalPages": 52,
   "hasMore": true
 }
