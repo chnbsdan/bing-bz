@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "date": "2027-01-01",
+      "copyright": "在树上休息的狮子，塞伦盖蒂国家公园，坦桑尼亚 (© Photoservice/Getty Images Plus)",
+      "jpg": "https://cn.bing.com/th?id=OHR.TreeLions_ZH-CN7162636551_UHD.jpg",
+      "webp": "https://cn.bing.com/th?id=OHR.TreeLions_ZH-CN7162636551_UHD.jpg",
+      "thumb": "https://cn.bing.com/th?id=OHR.TreeLions_ZH-CN7162636551_400x240.jpg"
+    },
+    {
       "date": "2026-12-31",
       "copyright": "跨年夜午夜的大本钟，伦敦，英格兰 (© oversnap/Getty Images)",
       "jpg": "https://cn.bing.com/th?id=OHR.LondonNYE_ZH-CN5407461757_UHD.jpg",
@@ -286,18 +293,11 @@
       "jpg": "https://cn.bing.com/th?id=OHR.RedNice_ZH-CN3518429866_UHD.jpg",
       "webp": "https://cn.bing.com/th?id=OHR.RedNice_ZH-CN3518429866_UHD.jpg",
       "thumb": "https://cn.bing.com/th?id=OHR.RedNice_ZH-CN3518429866_400x240.jpg"
-    },
-    {
-      "date": "2026-11-20",
-      "copyright": "正在潜水的座头鲸，挪威北部特罗姆斯的克瓦尔岛 (© Espen Bergersen/Minden Pictures)",
-      "jpg": "https://cn.bing.com/th?id=OHR.Megaptera_ZH-CN3361807823_UHD.jpg",
-      "webp": "https://cn.bing.com/th?id=OHR.Megaptera_ZH-CN3361807823_UHD.jpg",
-      "thumb": "https://cn.bing.com/th?id=OHR.Megaptera_ZH-CN3361807823_400x240.jpg"
     }
   ],
   "page": 1,
   "pageSize": 42,
-  "total": 2158,
+  "total": 2159,
   "totalPages": 52,
   "hasMore": true
 }
